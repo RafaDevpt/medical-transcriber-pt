@@ -5,19 +5,31 @@
 
 <div align="center">
 
-# 🎙️ Medical Transcriber PT
+<img src="Assets/banner.svg" width="100%" alt="Medical Transcriber PT" />
 
-**Offline medical audio transcription in European Portuguese**
+<br />
 
-![Status](https://img.shields.io/badge/status-rebuild%20in%20progress-E3B341?style=for-the-badge)
-![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Offline](https://img.shields.io/badge/offline-100%25-6E5494?style=for-the-badge)
-![Language](https://img.shields.io/badge/PT--PT-006600?style=for-the-badge)
-![Platforms](https://img.shields.io/badge/Windows_·_Linux_·_macOS-0078D6?style=for-the-badge)
+[![CI](https://img.shields.io/github/actions/workflow/status/RafaDevpt/medical-transcriber-pt/ci.yml?branch=main&style=flat-square&label=CI&labelColor=0b1220)](https://github.com/RafaDevpt/medical-transcriber-pt/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/RafaDevpt/medical-transcriber-pt?style=flat-square&label=release&color=34d399&labelColor=0b1220)](https://github.com/RafaDevpt/medical-transcriber-pt/releases/latest)
+![status](https://img.shields.io/badge/status-rebuild_in_progress-f59e0b?style=flat-square&labelColor=0b1220)
+![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&labelColor=0b1220&logo=python&logoColor=white)
+![offline](https://img.shields.io/badge/offline-100%-6E5494?style=flat-square&labelColor=0b1220)
+![language](https://img.shields.io/badge/language-PT--PT-006600?style=flat-square&labelColor=0b1220)
+![platforms](https://img.shields.io/badge/platforms-Windows_·_Linux_·_macOS-0078D6?style=flat-square&labelColor=0b1220)
+![licence](https://img.shields.io/badge/licence-GPL--3.0-f59e0b?style=flat-square&labelColor=0b1220)
 
-<a href="https://github.com/RafaDevpt/Personal-AI-Projects"><img src="https://img.shields.io/badge/←_back_to_index-30363D?style=flat-square" /></a>
+<br /><br />
+
+<a href="https://github.com/RafaDevpt/Personal-AI-Projects"><img src="https://img.shields.io/badge/←_back_to_the_index-30363d?style=for-the-badge" /></a>
+<a href="https://github.com/RafaDevpt/medical-transcriber-pt/releases/latest"><img src="https://img.shields.io/badge/download_the_latest_release_→-34d399?style=for-the-badge&labelColor=0b1220" /></a>
+
+<sub>Part of <a href="https://github.com/RafaDevpt/Personal-AI-Projects"><b>Personal AI Projects</b></a> by Redfox</sub>
 
 </div>
+
+# 🎙️ Medical Transcriber PT
+
+> **Offline medical audio transcription in European Portuguese**
 
 > ⚠️ **Rebuilt from scratch.** The original v3 ("Premium", December 2025) was lost — this is a clean reimplementation with a modern interface and lighter local models.
 
@@ -43,9 +55,9 @@ Generic transcription tools handle PT-BR far better than PT-PT, and medical voca
 
 - No cloud service, no API call, no telemetry — **audio never leaves the machine**
 - Models run locally; there is no account and no upload step
-- Transcriptions are written where you tell them to be written, nowhere else
+- Transcriptions are written where the user chooses, nowhere else
 
-If you use this with real recordings, you remain responsible for lawful basis, consent, storage and retention. The tool keeps the data local; the obligations are still yours.
+Anyone using it with real recordings remains responsible for lawful basis, consent, storage and retention. The tool keeps the data local; the obligations stay with the user.
 
 ---
 
@@ -71,12 +83,12 @@ The cost, stated up front: **a fix to the transcription engine has to be applied
 
 | | |
 | :--- | :--- |
-| **OS** | Windows 10/11, Linux, macOS — **three independent versions**, one per system, in `Windows/`, `Linux/` and `macOS/`. Pick yours and ignore the other two |
+| **OS** | Windows 10/11, Linux, macOS — **three independent versions**, one per system, in `Windows/`, `Linux/` and `macOS/`. Each user takes only the one for their system |
 | **Python** | 3.11 or newer |
 | **RAM** | 8 GB minimum, 16 GB recommended |
 | **Disk** | Space for the local model files |
 | **GPU** | Optional — CPU works, GPU is faster |
-| **Not from pip** | FFmpeg (required), Tkinter (GUI), PortAudio (dictation) — on Windows only FFmpeg. Run `--diagnostico` and it names the exact command for your machine, down to the right package manager for your distribution |
+| **Not from pip** | FFmpeg (required), Tkinter (GUI), PortAudio (dictation) — on Windows only FFmpeg. Run `--diagnostico` and it names the exact command for the machine, down to the right package manager for the distribution |
 
 ---
 
@@ -123,7 +135,7 @@ The previous version leaned on heavier models that were slow to load and demandi
 
 <br />
 
-Transcribe-then-fix-elsewhere means two tools and a copy-paste step. The correction pane keeps audio, transcript and edits in one place, so a term you correct once can be applied throughout.
+Transcribe-then-fix-elsewhere means two tools and a copy-paste step. The correction pane keeps audio, transcript and edits in one place, so a term corrected once can be applied throughout.
 
 </details>
 
@@ -155,7 +167,7 @@ This is a personal transcription tool. It is **not a medical device**, produces 
 
 ---
 
-## License
+## Licence
 
 GPL-3.0 — see [`LICENSE`](LICENSE) in the repository root.
 
@@ -166,9 +178,9 @@ GPL-3.0 — see [`LICENSE`](LICENSE) in the repository root.
 
 ## 🐳 Docker & Terraform
 
-The graphical interface stays a desktop app: a container has no screen. Docker runs the command line, which is the part worth automating. / A interface gráfica continua a ser uma aplicação de secretária: num contentor não há ecrã. O Docker corre a linha de comandos, que é a parte que vale a pena automatizar.
+The graphical interface stays a desktop app: a container has no screen. Docker runs the command line, which is the part worth automating.
 
-Files / Ficheiros: [`Transcritor-Medico-PT/Linux/Dockerfile`](Transcritor-Medico-PT/Linux/Dockerfile) · [`Transcritor-Medico-PT/Linux/terraform/`](Transcritor-Medico-PT/Linux/terraform/)
+Files: [`Transcritor-Medico-PT/Linux/Dockerfile`](Transcritor-Medico-PT/Linux/Dockerfile) · [`Transcritor-Medico-PT/Linux/terraform/`](Transcritor-Medico-PT/Linux/terraform/)
 
 ### Docker
 
@@ -178,28 +190,28 @@ docker build -t local/transcritor-medico .
 docker run --rm local/transcritor-medico --help
 ```
 
-Everything the app reads or writes lives in `/dados`; mount a folder there and run as your own user (`--user`) so the files it writes are yours. / Tudo o que a aplicação lê ou escreve vive em `/dados`; monte lá uma pasta e corra com o seu utilizador (`--user`) para os ficheiros escritos serem seus.
+Everything the app reads or writes lives in `/dados`; a host folder is mounted there and the container runs as the invoking user (`--user`), so the files it writes belong to that user.
 
-Transcribe every file in ./audio / Transcrever todos os ficheiros de ./audio:
+Transcribe every file in ./audio:
 
 ```bash
 docker run --rm --user "$(id -u):$(id -g)" -v "$PWD:/dados" local/transcritor-medico --batch --audio-dir audio --output-dir transcricoes --model small
 ```
 
-The first run downloads the model, so it needs network; it is kept in `.cache/` inside the mounted folder, and later runs can use `--network none`. / A primeira execução descarrega o modelo e precisa de rede; fica guardado em `.cache/` dentro da pasta montada, e as seguintes podem correr com `--network none`.
+The first run downloads the model, so it needs network; it is kept in `.cache/` inside the mounted folder, and later runs can use `--network none`.
 
 ### Terraform
 
-Builds the image and creates a container with the same hardening (read-only filesystem, no capabilities, unprivileged user). / Constrói a imagem e cria um contentor com o mesmo endurecimento (sistema de ficheiros só de leitura, sem capacidades, utilizador sem privilégios).
+Builds the image and creates a container with the same hardening (read-only filesystem, no capabilities, unprivileged user).
 
 ```bash
 cd Transcritor-Medico-PT/Linux/terraform
 mkdir -p dados
 terraform init
 terraform apply -var "pasta_dados=./dados" -var "utilizador=$(id -u):$(id -g)"
-docker logs transcritor-medico            # output / resultado
-docker start -a transcritor-medico        # run again with the same settings / correr de novo
+docker logs transcritor-medico            # output
+docker start -a transcritor-medico        # run again with the same settings
 terraform destroy
 ```
 
-Change what it runs with `-var 'comando=[...]'` (default: `["--batch", "--audio-dir", "audio", "--output-dir", "transcricoes", "--model", "small"]`). Secrets go in `TF_VAR_ambiente`, never in the `.tf` files. / Mude o que corre com `-var 'comando=[...]'`. Os segredos vão em `TF_VAR_ambiente`, nunca nos ficheiros `.tf`.
+Change what it runs with `-var 'comando=[...]'` (default: `["--batch", "--audio-dir", "audio", "--output-dir", "transcricoes", "--model", "small"]`). Secrets go in `TF_VAR_ambiente`, never in the `.tf` files.
